@@ -1,0 +1,14 @@
+# Preserve UTF-16 LE BOM + CRLF on Rainmeter INI/INC files
+*.ini -text
+*.inc -text
+
+# Binary assets
+*.png binary
+*.ico binary
+
+# Lua must stay LF / ASCII
+*.lua text eol=lf
+
+# Windows scripts
+*.ps1 text eol=crlf
+*.bat text eol=crlf
